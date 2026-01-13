@@ -1,0 +1,25 @@
+{
+  "name": "srfc37-demo",
+  "version": "1.0.0",
+  "description": "Demo CLI for sRFC37 Token ACL implementation",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "srfc37-demo": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test-thaw": "node src/test-thaw.js",
+    "test-thaw-success": "node src/test-thaw-success.js",
+    "allowlist": "node src/allowlist.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "@solana/spl-token": "^0.4.9",
+    "commander": "^12.1.0",
+    "bs58": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
