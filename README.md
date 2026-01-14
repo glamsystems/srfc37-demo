@@ -1,6 +1,6 @@
 # sRFC37 Token ACL Demo
 
-A JavaScript CLI demonstration of [sRFC37](https://forum.solana.com/t/srfc-00037-permissioned-token-standard-using-token22-s-default-account-state-extension/1813) - a permissioned token mechanism for Solana using Token-2022's Default Account State extension with delegated freeze authority.
+A JavaScript CLI demonstration of [sRFC37](https://github.com/solana-foundation/SRFCs/discussions/2) - a permissioned token mechanism for Solana using Token-2022's Default Account State extension with delegated freeze authority.
 
 ## Overview
 
